@@ -5,7 +5,7 @@ Deploy your apps with  [AppDonia](https://appdonia.com)
 [![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/whatsbox)
 
 <p align="center">
-  <img src="https://whatsdesk.mobidonia.com/default/wpbox/herocalls.png" alt="WhatsDesk Banner" style="max-width: 100%; height: auto;">
+  <img src="https://res.cloudinary.com/duik6pynh/image/upload/f_auto,q_auto/v1795706474/appdonia/items/prHjpXfZ0eHbvmdb53huuBPUUpA9Mlk7JfsM8NIC" alt="WhatsDesk Banner" style="max-width: 100%; height: auto;">
 </p>
 
 ## 🖥️ Live Demos
