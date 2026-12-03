@@ -1,9 +1,8 @@
 # WhatsDesk -  WhatsApp marketing and automation platform
 
-Grow your organic traffic with [TryRoki](https://tryroki.com)
+Deploy your apps with  [AppDonia](https://appdonia.com)
 
-
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/whatsdesk?referralCode=0BbSHu&utm_medium=integration&utm_source=template&utm_campaign=generic)
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/whatsbox)
 
 <p align="center">
   <img src="https://whatsdesk.mobidonia.com/default/wpbox/herocalls.png" alt="WhatsDesk Banner" style="max-width: 100%; height: auto;">
